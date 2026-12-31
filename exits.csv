@@ -1,0 +1,21 @@
+exit_id,from_room,to_room,label,requires,locked_text,x,y,w,h
+foyer_to_library,foyer,library,Walk into the Library,,,21,10,2,2
+library_to_foyer,library,foyer,Return to the Foyer,,,21,10,2,2
+foyer_to_kitchen,foyer,kitchen,Walk into the Kitchen,,,30,15,1,2
+kitchen_to_foyer,kitchen,foyer,Return to the Foyer,,,30,15,1,2
+foyer_to_gallery,foyer,gallery,Walk into the Portrait Gallery,,,13,15,1,2
+gallery_to_foyer,gallery,foyer,Return to the Foyer,,,13,15,1,2
+foyer_to_conservatory,foyer,conservatory,Step into the Conservatory,,,13,24,1,2
+conservatory_to_foyer,conservatory,foyer,Return to the Foyer,,,13,24,1,2
+library_to_study,library,study,Slip into the Study,,,13,5,1,2
+study_to_library,study,library,Go back to the Library,,,13,5,1,2
+library_to_music,library,music,Walk into the Music Room,,,30,5,1,2
+music_to_library,music,library,Go back to the Library,,,30,5,1,2
+music_to_kitchen,music,kitchen,Take the servants' passage to the Kitchen,,,37,10,2,2
+kitchen_to_music,kitchen,music,Take the servants' passage to the Music Room,,,37,10,2,2
+gallery_to_conservatory,gallery,conservatory,Walk into the Conservatory,,,6,20,2,2
+conservatory_to_gallery,conservatory,gallery,Walk into the Portrait Gallery,,,6,20,2,2
+study_to_gallery,study,gallery,Take the secret passage to the Gallery,flag:passage,Solid wall. There is a draught coming through the cracks.,5,10,2,2
+gallery_to_study,gallery,study,Take the secret passage to the Study,flag:passage,Solid wall. There is a draught coming through the cracks.,5,10,2,2
+kitchen_to_cellar,kitchen,cellar,Go down to the Cellar,flag:cellar_open,The cellar door is locked.,37,20,2,2
+cellar_to_kitchen,cellar,kitchen,Climb back up to the Kitchen,,,37,20,2,2

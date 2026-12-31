@@ -1,0 +1,8 @@
+[
+ {"ending_id":"front_door","title":"Front Door Escape","kind":"win","base_score":100,"text":"Cold night air hits your face and you run down the drive without looking back. You are free. But in an upstairs window, a lantern is still moving from room to room."},
+ {"ending_id":"truth","title":"The Truth Revealed","kind":"win","base_score":150,"text":"By morning the diary is on a police desk. It tells how the Ravenmoors locked a sick child inside to protect the family name. The house is opened, and the story is finally told."},
+ {"ending_id":"tunnel","title":"Secret Tunnel Escape","kind":"win","base_score":80,"text":"You crawl through wet earth and burst out under a hollow tree at the bottom of the garden. Nobody saw you leave. Nobody will believe you were there."},
+ {"ending_id":"peace","title":"Rest in Peace","kind":"win","base_score":180,"text":"Mr. Harrow kneels beside the stone and closes his hand around the locket. He looks at you, nods once, and is gone. Every lock in the house clicks open together."},
+ {"ending_id":"caught","title":"Caught by the Caretaker","kind":"lose","base_score":0,"text":"A lantern lights your face for the last time. 'Nobody leaves,' he says, almost kindly. 'It is safer inside.'"},
+ {"ending_id":"out_of_time","title":"Out of Time","kind":"lose","base_score":0,"text":"Dawn. Every lock in the mansion turns at once, and none of them will open again until the next full moon."}
+]

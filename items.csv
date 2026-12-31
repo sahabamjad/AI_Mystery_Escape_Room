@@ -1,0 +1,14 @@
+fact_id,kind,name,icon,description,found_text,template
+item:brass_key,item,Brass Key,key_small,A small ornate key. It fits a desk drawer.,A hidden panel clicks open and a small BRASS KEY falls into your hand.,
+item:cellar_key,item,Iron Cellar Key,key_iron,A heavy iron key for the cellar door.,You take a heavy IRON KEY.,
+item:main_key,item,Main Door Key,key_main,The big brass key for the main door.,You hold the MAIN DOOR KEY. The way out is south of the foyer.,
+item:lantern,item,Oil Lantern,lantern,Your light reaches further and dark places can be searched.,You found an OIL LANTERN. Your light reaches much further now.,
+item:crowbar,item,Crowbar,crowbar,A strong iron bar for prying things open.,You found a CROWBAR.,
+item:diary,item,Caretaker's Diary,diary,Mr. Harrow's diary. It tells what really happened in this house.,You found the CARETAKER'S DIARY. The last entry is about his daughter Elsie.,
+item:locket,item,Silver Locket,locket,"A child's locket, engraved 'Elsie'.","You found a SILVER LOCKET engraved 'Elsie'. Suddenly the house is very quiet.",
+clue:digit_1,clue,Torn Page,page,A clue about the first wheel of the safe.,,"Torn page: 'WHEEL ONE. The hour when the great clock in the foyer stopped.'"
+clue:digit_2,clue,Scribbled Note,page,A clue about the second wheel of the safe.,,"Scribbled note: 'WHEEL TWO. {a} guests came, {b} more followed. How many never left?'"
+clue:digit_3,clue,Faded Postcard,page,A clue about the third wheel of the safe.,,"Faded postcard: 'WHEEL THREE. Count the flames that burn in the Music Room.'"
+clue:tunnel,clue,Scratched Message,page,A clue about a secret way out through the cellar.,,"Scratched into wood: 'The cellar bricks beside the stairs are loose. A crowbar will open the old tunnel.'"
+clue:clock_hour,clue,Stopped Clock,eye,What the clock shows.,,"The foyer clock stopped at exactly {value} o'clock."
+clue:flames,clue,Candle Flames,eye,What the candelabrum shows.,,"Flames burning on the candelabrum in the Music Room: {value}."

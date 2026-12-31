@@ -1,0 +1,11 @@
+[
+ {"riddle_id":"r_clock","tier":1,"object_id":"clock","text":"I have a face but never smile, and two hands that never hold.","hint":"It tells you something, although this one stopped."},
+ {"riddle_id":"r_piano","tier":1,"object_id":"piano","text":"My teeth are black and white, and I sing when you press them.","hint":"Look in the Music Room."},
+ {"riddle_id":"r_globe","tier":1,"object_id":"globe","text":"I carry every ocean and not one drop of water.","hint":"It is round, and it stands in the Study."},
+ {"riddle_id":"r_mirror","tier":2,"object_id":"mirror","text":"Raise your right hand and I raise my left. I have met everyone in this house, and I remember nobody.","hint":"It hangs on a wall and copies you."},
+ {"riddle_id":"r_books","tier":2,"object_id":"bookshelf","text":"We have spines but no bones, and leaves but no branches.","hint":"There are hundreds of them in one room."},
+ {"riddle_id":"r_fire","tier":2,"object_id":"fireplace","text":"Feed me and I live. Give me a drink and I die.","hint":"It is warm, and it is in the Foyer."},
+ {"riddle_id":"r_armour","tier":3,"object_id":"armour","text":"My master left centuries ago. I still keep his shape, and I still stand guard.","hint":"It is hollow, and it was made for war."},
+ {"riddle_id":"r_gram","tier":3,"object_id":"gramophone","text":"I have a throat of brass and no breath. The dead sing through me when I scratch a circle.","hint":"It plays records."},
+ {"riddle_id":"r_fountain","tier":3,"object_id":"fountain","text":"I was built to run and never took a step. Now my open mouth is dry.","hint":"It once held water, under a glass roof."}
+]

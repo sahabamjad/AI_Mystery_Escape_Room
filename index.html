@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AI Mystery Escape Room</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <section id="stage">
+    <canvas id="view" tabindex="0" aria-label="Game view of the mansion"></canvas>
+    <div id="danger"></div>
+
+    <div id="top">
+      <div id="clock"><b id="time">13:00</b><span>until dawn</span></div>
+      <div id="candles" title="Strikes left"></div>
+    </div>
+    <ul id="objectives"></ul>
+    <div id="roomname"></div>
+    <div id="mind" hidden></div>
+
+    <div id="story" aria-live="polite"></div>
+    <div id="prompt"></div>
+    <div id="channel" hidden><span></span><i><b></b></i></div>
+    <div id="meters">
+      <div id="stamina"><b></b></div>
+      <div id="bottles"></div>
+    </div>
+
+    <div id="choices" hidden></div>
+    <div id="puzzle" hidden></div>
+    <div id="screen"></div>
+  </section>
+
+  <aside id="book">
+    <canvas id="map" width="240" height="166" aria-label="Map of the rooms you have visited"></canvas>
+    <h2>Inventory</h2>
+    <div id="inventory"></div>
+    <h2>Notebook of clues</h2>
+    <div id="clues"></div>
+    <div id="buttons">
+      <button data-key="KeyH"><kbd>H</kbd> Hint</button>
+      <button data-key="KeyV"><kbd>V</kbd> AI vision</button>
+      <button data-key="Escape"><kbd>Esc</kbd> Menu</button>
+    </div>
+  </aside>
+</div>
+<script src="art.js"></script>
+<script src="audio.js"></script>
+<script src="light.js"></script>
+<script src="link.js"></script>
+<script src="ui.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

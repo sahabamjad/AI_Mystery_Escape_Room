@@ -1,0 +1,24 @@
+{
+ "puzzles": {
+  "riddle_painting": {"type": "riddle", "title": "The Strange Painting", "intro": "The answer is a thing in this house. Find it and touch it."},
+  "number_cabinet": {"type": "number", "title": "The Number Dial", "intro": "What number comes next? Set the wheels and pull the handle."},
+  "fuse_box": {"type": "fuse", "title": "The Fuse Box", "intro": "Flip switches until the voltage matches the mark exactly."},
+  "piano_melody": {"type": "melody", "title": "Elsie's Lullaby", "intro": "Listen, then play the same notes."},
+  "code_safe": {"type": "code", "title": "The Wall Safe", "intro": "Set the three wheels. The clues are in your notebook."}
+ },
+ "sequence_types": {
+  "1": ["arithmetic", "geometric"],
+  "2": ["increasing_diff", "squares_plus"],
+  "3": ["fibonacci_like", "alternating_ops"]
+ },
+ "difficulty": {
+  "1": {"name": "Easy", "time_limit": 900, "alarm_limit": 4, "patrol_speed": 1.7, "chase_speed": 3.3, "vision": 6.0, "hearing": 0.75, "memory": 4, "anticipate": 0.0, "check_hiding": 0.0, "code_feedback": "positions", "alarm_every_wrong_codes": 0, "free_puzzle_hint_after": 1, "melody": 4, "fuses": 5, "fuses_on": 2},
+  "2": {"name": "Normal", "time_limit": 780, "alarm_limit": 3, "patrol_speed": 2.0, "chase_speed": 3.8, "vision": 7.5, "hearing": 1.0, "memory": 6, "anticipate": 0.2, "check_hiding": 0.15, "code_feedback": "count", "alarm_every_wrong_codes": 0, "free_puzzle_hint_after": 3, "melody": 5, "fuses": 6, "fuses_on": 3},
+  "3": {"name": "Hard", "time_limit": 660, "alarm_limit": 3, "patrol_speed": 2.3, "chase_speed": 4.2, "vision": 9.0, "hearing": 1.2, "memory": 8, "anticipate": 0.45, "check_hiding": 0.4, "code_feedback": "none", "alarm_every_wrong_codes": 3, "free_puzzle_hint_after": 99, "melody": 6, "fuses": 8, "fuses_on": 4}
+ },
+ "hint_cost_seconds": 15,
+ "caught_cost_seconds": 20,
+ "grace_seconds": 20,
+ "bottles_in_house": 5,
+ "bottle_capacity": 3
+}

@@ -1,0 +1,441 @@
+{
+  "tests": [
+    {
+      "id": "TC01",
+      "title": "All CSV and JSON files load with Pandas",
+      "expected": "8 rooms, 5 puzzles, 6 endings",
+      "actual": "8 rooms, 58 objects, 19 hiding places, 6 endings",
+      "status": "PASS",
+      "seconds": 0.0
+    },
+    {
+      "id": "TC02",
+      "title": "Cleaning removes empty and duplicate rows and trims spaces",
+      "expected": "4 dirty rows become 2 clean rows",
+      "actual": "4 rows read, 2 kept",
+      "status": "PASS",
+      "seconds": 0.002
+    },
+    {
+      "id": "TC03",
+      "title": "A wrong room name in a data file is reported",
+      "expected": "DataValidationError",
+      "actual": "exits.csv: unknown room 'libary' in foyer_to_library",
+      "status": "PASS",
+      "seconds": 0.026
+    },
+    {
+      "id": "TC04",
+      "title": "A missing data file is reported",
+      "expected": "DataValidationError",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 0.0
+    },
+    {
+      "id": "TC05",
+      "title": "Every object can be reached on foot when all doors are open",
+      "expected": "all objects reachable",
+      "actual": "58 of 58 objects reachable",
+      "status": "PASS",
+      "seconds": 0.004
+    },
+    {
+      "id": "TC06",
+      "title": "The cellar and the secret passage are closed until their rule is true",
+      "expected": "tiles blocked before, open after",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 0.0
+    },
+    {
+      "id": "TC07",
+      "title": "300 random mansions can all be completed through the main door",
+      "expected": "BFS finds a way out in every one",
+      "actual": "300 of 300 solvable",
+      "status": "PASS",
+      "seconds": 20.453
+    },
+    {
+      "id": "TC08",
+      "title": "The same mansion number gives the same mansion",
+      "expected": "identical snapshots",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 0.092
+    },
+    {
+      "id": "TC09",
+      "title": "Different numbers give different mansions",
+      "expected": "at least 95 of 100 layouts differ",
+      "actual": "100 different layouts, 92 different safe codes in 100 mansions",
+      "status": "PASS",
+      "seconds": 5.253
+    },
+    {
+      "id": "TC10",
+      "title": "BFS returns a legal plan that ends at the main door",
+      "expected": "every step allowed by the rules",
+      "actual": "16 steps, all legal",
+      "status": "PASS",
+      "seconds": 0.061
+    },
+    {
+      "id": "TC11",
+      "title": "A* finds the cheapest plan (checked against exhaustive uniform-cost search)",
+      "expected": "same cost for 40 mansions",
+      "actual": "40 of 40 costs equal",
+      "status": "PASS",
+      "seconds": 13.881
+    },
+    {
+      "id": "TC12",
+      "title": "The A* heuristic never over-estimates",
+      "expected": "h <= real cost along every plan",
+      "actual": "1476 states checked",
+      "status": "PASS",
+      "seconds": 10.216
+    },
+    {
+      "id": "TC13",
+      "title": "A* opens fewer states than BFS",
+      "expected": "lower average over 60 mansions",
+      "actual": "BFS 8760, A* 666 states on average",
+      "status": "PASS",
+      "seconds": 9.737
+    },
+    {
+      "id": "TC14",
+      "title": "All four winning endings are possible in every mansion",
+      "expected": "found for 50 mansions",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 20.912
+    },
+    {
+      "id": "TC15",
+      "title": "The story tree has one branch per legal choice and different branches differ",
+      "expected": "distinct situations",
+      "actual": "9 choices at the start, 74 nodes to depth 2",
+      "status": "PASS",
+      "seconds": 0.046
+    },
+    {
+      "id": "TC16",
+      "title": "With key and diary the tree shows two different endings",
+      "expected": "front door and truth",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 0.063
+    },
+    {
+      "id": "TC17",
+      "title": "A* on the map gives a shortest walk (checked against Dijkstra)",
+      "expected": "equal length for 60 random walks, fewer tiles opened",
+      "actual": "60 of 60 shortest; BFS 417 and A* 93 tiles opened on average",
+      "status": "PASS",
+      "seconds": 0.282
+    },
+    {
+      "id": "TC18",
+      "title": "Sound goes around walls, not through them",
+      "expected": "walking distance larger than straight distance",
+      "actual": "study to gallery: 3 tiles in a straight line, 28 tiles for the sound",
+      "status": "PASS",
+      "seconds": 0.003
+    },
+    {
+      "id": "TC19",
+      "title": "Walls and shut doors block sight, open doors do not",
+      "expected": "blocked, blocked, clear",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 0.0
+    },
+    {
+      "id": "TC20",
+      "title": "With nothing to see or hear he patrols",
+      "expected": "behaviour patrol with a path",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 0.001
+    },
+    {
+      "id": "TC21",
+      "title": "Seeing the player makes him inspect, then chase",
+      "expected": "inspect -> chase, path ends at the player",
+      "actual": "inspect -> chase",
+      "status": "PASS",
+      "seconds": 0.003
+    },
+    {
+      "id": "TC22",
+      "title": "He does not see behind his back",
+      "expected": "patrol",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 0.001
+    },
+    {
+      "id": "TC23",
+      "title": "Without a candle the player is seen from a shorter distance",
+      "expected": "seen with light, not seen without",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 0.001
+    },
+    {
+      "id": "TC24",
+      "title": "A thrown bottle attracts him",
+      "expected": "investigate, path ends at the bottle",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 0.005
+    },
+    {
+      "id": "TC25",
+      "title": "Hiding when he is not looking works",
+      "expected": "he never opens the cupboard",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 0.017
+    },
+    {
+      "id": "TC26",
+      "title": "Hiding while he watches fails",
+      "expected": "drag_out, then caught",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 0.001
+    },
+    {
+      "id": "TC27",
+      "title": "After losing the player he searches, then returns to his patrol",
+      "expected": "chase -> search -> patrol",
+      "actual": "inspect -> chase -> search -> patrol",
+      "status": "PASS",
+      "seconds": 0.093
+    },
+    {
+      "id": "TC28",
+      "title": "One complete thought is fast enough for real time",
+      "expected": "under 50 ms on average",
+      "actual": "5.0 ms per thought",
+      "status": "PASS",
+      "seconds": 0.497
+    },
+    {
+      "id": "TC29",
+      "title": "Mistakes and hints lower the level, clean solving raises it",
+      "expected": "Normal -> Easy, Normal -> Hard",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 0.0
+    },
+    {
+      "id": "TC30",
+      "title": "The level changes the caretaker too",
+      "expected": "speed, sight and hearing grow with the level",
+      "actual": "chase speed 3.3 / 3.8 / 4.2 tiles per second",
+      "status": "PASS",
+      "seconds": 0.0
+    },
+    {
+      "id": "TC31",
+      "title": "Every number sequence fits on the three wheels",
+      "expected": "6 types x 300 answers between 0 and 999",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 0.014
+    },
+    {
+      "id": "TC32",
+      "title": "The fuse box always has a solution",
+      "expected": "solved for 3 levels x 100",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 0.007
+    },
+    {
+      "id": "TC33",
+      "title": "Badly formed answers are refused without a penalty",
+      "expected": "message, no wrong attempt counted",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 0.064
+    },
+    {
+      "id": "TC34",
+      "title": "A wrong answer is counted and makes a noise the caretaker can hear",
+      "expected": "1 wrong attempt, 1 noise",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 0.062
+    },
+    {
+      "id": "TC35",
+      "title": "The riddle is answered by touching the right object",
+      "expected": "wrong object refused, right object gives the brass key",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 0.062
+    },
+    {
+      "id": "TC36",
+      "title": "Locks open only with the right item",
+      "expected": "desk, safe, crate and main door refuse at the start",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 0.061
+    },
+    {
+      "id": "TC37",
+      "title": "An object cannot be used from another room",
+      "expected": "refused",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 0.107
+    },
+    {
+      "id": "TC38",
+      "title": "Risky choices help and hurt",
+      "expected": "cellar open with one strike; passage open with noise; potion costs 40 s",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 0.061
+    },
+    {
+      "id": "TC39",
+      "title": "Ending: Front Door Escape",
+      "expected": "reached in 10 different mansions",
+      "actual": "10 of 10 games, last score 160",
+      "status": "PASS",
+      "seconds": 2.685
+    },
+    {
+      "id": "TC40",
+      "title": "Ending: The Truth Revealed",
+      "expected": "reached in 10 different mansions",
+      "actual": "10 of 10 games, last score 210",
+      "status": "PASS",
+      "seconds": 4.895
+    },
+    {
+      "id": "TC41",
+      "title": "Ending: Secret Tunnel Escape",
+      "expected": "reached in 10 different mansions",
+      "actual": "10 of 10 games, last score 140",
+      "status": "PASS",
+      "seconds": 0.787
+    },
+    {
+      "id": "TC42",
+      "title": "Ending: Rest in Peace",
+      "expected": "reached in 10 different mansions",
+      "actual": "10 of 10 games, last score 240",
+      "status": "PASS",
+      "seconds": 0.909
+    },
+    {
+      "id": "TC43",
+      "title": "Three catches on Normal end the night",
+      "expected": "strike, back to the foyer, then ending caught",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 0.072
+    },
+    {
+      "id": "TC44",
+      "title": "The night ends when the time is over",
+      "expected": "ending out_of_time",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 0.107
+    },
+    {
+      "id": "TC45",
+      "title": "The hint button: first a room, then the exact step with a trail",
+      "expected": "two different texts, a path, 30 s lost",
+      "actual": "Go to the Reading Table in the Old Library: Check the reading table.",
+      "status": "PASS",
+      "seconds": 0.072
+    },
+    {
+      "id": "TC46",
+      "title": "A game saved in the middle continues exactly",
+      "expected": "same state, and it can still be won",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 0.317
+    },
+    {
+      "id": "TC47",
+      "title": "Damaged, foreign or unsafe save files are refused",
+      "expected": "SaveError, no crash",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 0.189
+    },
+    {
+      "id": "TC48",
+      "title": "Every move is written down for the summary",
+      "expected": "room, time, choice and number of options stored",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 0.063
+    },
+    {
+      "id": "TC49",
+      "title": "Repeated or merged browser messages are handled exactly once",
+      "expected": "1 hint counted after the same message arrives twice",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 0.07
+    },
+    {
+      "id": "TC50",
+      "title": "The view for the browser never contains the puzzle answers",
+      "expected": "no answer, code or solution fields",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 0.062
+    },
+    {
+      "id": "TC51",
+      "title": "The complete Streamlit page starts without an error",
+      "expected": "5 tabs, save buttons, no exception",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 1.036
+    },
+    {
+      "id": "TC52",
+      "title": "The Search lab runs both algorithms from the page",
+      "expected": "tables with BFS and A*, no exception",
+      "actual": "as expected",
+      "status": "PASS",
+      "seconds": 1.351
+    }
+  ],
+  "total": 52,
+  "passed": 52,
+  "simulation": {
+    "mansions": 200,
+    "attempts": 1.0,
+    "par": 16.97,
+    "bfs_steps": 9.105,
+    "astar_steps": 9.84,
+    "bfs_cost": 11.135,
+    "astar_cost": 10.43,
+    "bfs_states": 8130.605,
+    "astar_states": 627.965,
+    "bfs_ms": 48.50318654999455,
+    "astar_ms": 56.190814089986816,
+    "par_min": 14.0,
+    "par_max": 24.0,
+    "walks": 500,
+    "walk_bfs": 474.9,
+    "walk_astar": 109.488
+  },
+  "run_at": "2026-12-29 19:34:29"
+}

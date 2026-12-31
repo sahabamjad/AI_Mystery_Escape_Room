@@ -1,0 +1,9 @@
+room_id,name,x,y,w,h,floor,dark,description
+foyer,Grand Foyer,14,12,16,15,marble,false,"Moonlight falls through stained glass onto a checkered floor. The heavy oak MAIN DOOR to the south is bolted shut with a brass lock. Somewhere above you, a floorboard creaks."
+library,Old Library,14,2,16,8,wood,false,"Shelves crowd the room and the air smells of old paper. A steel cabinet with a NUMBER DIAL is bolted beside the shelves, and a red lever pokes out from the wall."
+study,Dim Study,1,2,12,8,carpet_red,false,"A candle flickers on a heavy writing desk. A steel WALL SAFE with three number wheels is set into the north wall."
+music,Music Room,31,2,13,8,wood_dark,false,"A grand piano waits in the middle of the room with its lid open. Nobody is playing, but one key is still moving."
+gallery,Portrait Gallery,1,12,12,8,carpet_blue,false,"Stern ancestors stare down from gilded frames. One STRANGE PAINTING hangs crooked, with tiny letters carved into its frame."
+kitchen,Cold Kitchen,31,12,13,8,tile,false,"Copper pots hang above a cold iron stove. A FUSE BOX hums on the wall, and a thick oak door in the south wall leads down to the Cellar."
+conservatory,Ruined Conservatory,1,22,12,8,stone,false,"Rain drips through broken glass. Dead vines hang over a dry fountain, and a small stone MEMORIAL stands in the corner with fresh flowers on it."
+cellar,Damp Cellar,31,22,13,8,dirt,true,"Cold air smells of earth and rust. It is far too dark to search without a lantern. One patch of the north wall looks loose."
